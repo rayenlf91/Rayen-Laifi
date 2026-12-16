@@ -1,7 +1,7 @@
 
 ## 🏆 Certificate
 
-**Python Essentials 1**
+**Python Essentials 🐍**
 
 Cisco Networking Academy × OpenEDG Python Institute
 
